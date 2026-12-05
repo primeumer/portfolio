@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Muhammad Umer Asif – Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== Navigation bar ===== -->
+    <nav id="nav" aria-label="Main">
+      <div class="wrap">
+        <b>Umer Asif</b>
+        <div>
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#portfolio">Portfolio</a><a href="#services">Services</a
+          ><a href="#blog">Blog</a><a href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== Hero: name, typing roles and particles ===== -->
+    <header class="hero" id="home">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <h1>Muhammad<br />Umer Asif</h1>
+        <p
+          class="roles"
+          id="roles"
+          aria-label="Full-Stack Developer, Next.js Developer, React Developer, Software Engineering Student"
+        >
+          Full-Stack Developer
+        </p>
+        <div class="btns">
+          <a class="btn main" href="#portfolio">See my work</a
+          ><a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== About me: text, photo and skills ===== -->
+      <section id="about">
+        <div class="wrap">
+          <h2>About Me</h2>
+          <div class="about-grid">
+            <div>
+              <p>
+                I’m <b>Muhammad Umer Asif</b>, a 7th-semester Software
+                Engineering student at The University of Faisalabad. I build
+                full-stack web apps with Next.js, React and MongoDB, from
+                responsive interfaces to authentication, REST APIs, AI
+                integration and automated tests. I learn fast, and I’m now
+                moving deeper into backend development, cloud deployment and
+                modern engineering practice.
+              </p>
+              <dl>
+                <dt>Name</dt>
+                <dd>Muhammad Umer Asif</dd>
+                <dt>Location</dt>
+                <dd>Faisalabad, Pakistan</dd>
+                <dt>Phone Number</dt>
+                <dd>0302-0654730</dd>
+                <dt>E-Mail</dt>
+                <dd>umer.alwl989@gmail.com</dd>
+              </dl>
+            </div>
+            <img
+              class="photo"
+              alt="Portrait of Muhammad Umer Asif"
+              width="640"
+              height="800"
+              src="images/photo.jpg"
+            />
+          </div>
+          <h3 class="sub">Skills</h3>
+          <div class="skills-grid">
+            <div class="skill">
+              <b><span>HTML5 &amp; CSS3</span><span>90%</span></b>
+              <div class="skill-track">
+                <div class="skill-fill" data-w="90"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <b><span>React &amp; Next.js</span><span>85%</span></b>
+              <div class="skill-track">
+                <div class="skill-fill" data-w="85"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <b><span>TypeScript</span><span>80%</span></b>
+              <div class="skill-track">
+                <div class="skill-fill" data-w="80"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <b><span>MongoDB &amp; REST APIs</span><span>78%</span></b>
+              <div class="skill-track">
+                <div class="skill-fill" data-w="78"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <b><span>Testing (Vitest, RTL)</span><span>70%</span></b>
+              <div class="skill-track">
+                <div class="skill-fill" data-w="70"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <b><span>Git &amp; Vercel</span><span>75%</span></b>
+              <div class="skill-track">
+                <div class="skill-fill" data-w="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Portfolio: filterable project tiles ===== -->
+      <section id="portfolio" class="alt">
+        <div class="wrap">
+          <h2>Portfolio</h2>
+          <div class="tabs" role="group" aria-label="Filter portfolio">
+            <button class="tab" data-f="all" aria-pressed="true">All</button>
+            <button class="tab" data-f="web" aria-pressed="false">
+              Web Design
+            </button>
+            <button class="tab" data-f="app" aria-pressed="false">
+              Applications
+            </button>
+            <button class="tab" data-f="dev" aria-pressed="false">
+              Development
+            </button>
+          </div>
+          <div class="cards-grid">
+            <article class="tile tile--todo" data-c="app dev" tabindex="0">
+              <svg viewBox="0 0 320 190" aria-hidden="true">
+                <rect
+                  x="70"
+                  y="16"
+                  width="180"
+                  height="152"
+                  rx="12"
+                  fill="#fff"
+                  fill-opacity=".96"
+                />
+                <rect
+                  x="86"
+                  y="30"
+                  width="70"
+                  height="9"
+                  rx="4"
+                  fill="#14213d"
+                />
+                <g fill="none" stroke="#1f7a5c" stroke-width="2">
+                  <circle cx="94" cy="58" r="7" />
+                  <circle cx="94" cy="84" r="7" />
+                  <circle cx="94" cy="110" r="7" />
+                </g>
+                <circle cx="94" cy="136" r="7" fill="#1f7a5c" />
+                <path
+                  d="M90.5 136l2.5 2.5 4.5-5"
+                  stroke="#fff"
+                  stroke-width="2"
+                  fill="none"
+                />
+                <g fill="#c5cfdd">
+                  <rect x="110" y="54" width="86" height="8" rx="4" />
+                  <rect x="110" y="80" width="72" height="8" rx="4" />
+                  <rect x="110" y="106" width="90" height="8" rx="4" />
+                  <rect x="110" y="132" width="60" height="8" rx="4" />
+                </g>
+                <rect
+                  x="204"
+                  y="51"
+                  width="38"
+                  height="14"
+                  rx="7"
+                  fill="#f8c9b3"
+                />
+                <rect
+                  x="204"
+                  y="77"
+                  width="38"
+                  height="14"
+                  rx="7"
+                  fill="#b9e3d1"
+                />
+                <rect
+                  x="204"
+                  y="103"
+                  width="38"
+                  height="14"
+                  rx="7"
+                  fill="#e3e9f1"
+                />
+              </svg>
+              <h3>Todo List App</h3>
+              <div class="tile-overlay">
+                <em>Next.js, MongoDB, TypeScript</em>Secure sign-in with JWT and
+                bcrypt, due dates, priorities and tags, Gemini-powered text
+                refinement, tested with Vitest and deployed on Vercel.
+              </div>
+            </article>
+            <article class="tile tile--food" data-c="web" tabindex="0">
+              <svg viewBox="0 0 320 190" aria-hidden="true">
+                <rect
+                  x="30"
+                  y="14"
+                  width="260"
+                  height="18"
+                  rx="9"
+                  fill="#fff"
+                  fill-opacity=".22"
+                />
+                <circle cx="272" cy="23" r="6" fill="#5fd0a5" />
+                <g fill="#fff" fill-opacity=".96">
+                  <rect x="30" y="44" width="80" height="114" rx="10" />
+                  <rect x="120" y="44" width="80" height="114" rx="10" />
+                  <rect x="210" y="44" width="80" height="114" rx="10" />
+                </g>
+                <g fill="#f0a35e">
+                  <circle cx="70" cy="82" r="26" />
+                  <circle cx="160" cy="82" r="26" />
+                  <circle cx="250" cy="82" r="26" />
+                </g>
+                <g fill="#f7c98b">
+                  <circle cx="70" cy="82" r="16" />
+                  <circle cx="160" cy="82" r="16" />
+                  <circle cx="250" cy="82" r="16" />
+                </g>
+                <g fill="#c5cfdd">
+                  <rect x="42" y="120" width="56" height="7" rx="3" />
+                  <rect x="132" y="120" width="56" height="7" rx="3" />
+                  <rect x="222" y="120" width="56" height="7" rx="3" />
+                </g>
+                <g fill="#1f7a5c">
+                  <rect x="42" y="134" width="30" height="9" rx="4" />
+                  <rect x="132" y="134" width="30" height="9" rx="4" />
+                  <rect x="222" y="134" width="30" height="9" rx="4" />
+                </g>
+              </svg>
+              <h3>Restaurant Ordering</h3>
+              <div class="tile-overlay">
+                <em>HTML5, CSS3</em>Responsive ordering front end with menu
+                browsing, food categories, cart management and order placement.
+              </div>
+            </article>
+            <article class="tile tile--pages" data-c="web" tabindex="0">
+              <svg viewBox="0 0 320 190" aria-hidden="true">
+                <rect
+                  x="24"
+                  y="20"
+                  width="200"
+                  height="134"
+                  rx="10"
+                  fill="#fff"
+                  fill-opacity=".96"
+                />
+                <rect
+                  x="36"
+                  y="30"
+                  width="60"
+                  height="7"
+                  rx="3"
+                  fill="#14213d"
+                />
+                <rect
+                  x="36"
+                  y="46"
+                  width="176"
+                  height="42"
+                  rx="6"
+                  fill="#b9e3d1"
+                />
+                <g fill="#e3e9f1">
+                  <rect x="36" y="98" width="52" height="44" rx="5" />
+                  <rect x="96" y="98" width="52" height="44" rx="5" />
+                  <rect x="156" y="98" width="56" height="44" rx="5" />
+                </g>
+                <rect
+                  x="236"
+                  y="46"
+                  width="62"
+                  height="120"
+                  rx="12"
+                  fill="#14213d"
+                  stroke="#fff"
+                  stroke-opacity=".9"
+                  stroke-width="2"
+                />
+                <rect
+                  x="244"
+                  y="62"
+                  width="46"
+                  height="28"
+                  rx="4"
+                  fill="#5fd0a5"
+                  fill-opacity=".9"
+                />
+                <g fill="#fff" fill-opacity=".6">
+                  <rect x="244" y="100" width="46" height="8" rx="3" />
+                  <rect x="244" y="114" width="34" height="8" rx="3" />
+                  <rect x="244" y="128" width="46" height="8" rx="3" />
+                </g>
+              </svg>
+              <h3>Responsive Web Pages</h3>
+              <div class="tile-overlay">
+                <em>HTML5, CSS3</em>Responsive pages with consistent styling,
+                clear layout and easy navigation.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Services: what I do ===== -->
+      <section id="services">
+        <div class="wrap">
+          <h2>What I Do</h2>
+          <div class="services-grid">
+            <div>
+              <i>◧</i>
+              <h3>Web Design</h3>
+              <p>
+                Clean, responsive, animated interfaces in React and Next.js.
+              </p>
+            </div>
+            <div>
+              <i>&lt;/&gt;</i>
+              <h3>Development</h3>
+              <p>
+                Full-stack apps with REST APIs, MongoDB Atlas and JWT
+                authentication.
+              </p>
+            </div>
+            <div>
+              <i>✦</i>
+              <h3>AI Integration</h3>
+              <p>
+                Content generation and text tools built on the Google Gemini
+                API.
+              </p>
+            </div>
+            <div>
+              <i>✓</i>
+              <h3>Testing</h3>
+              <p>
+                Unit and component tests for validation, authentication and UI.
+              </p>
+            </div>
+            <div>
+              <i>☁</i>
+              <h3>Deployment</h3>
+              <p>Git and GitHub workflow with live deployment on Vercel.</p>
+            </div>
+            <div>
+              <i>▲</i>
+              <h3>Ads &amp; Visuals</h3>
+              <p>Facebook Ads campaigns and basic 3D animation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Experience and education ===== -->
+      <section id="resume" class="alt">
+        <div class="wrap">
+          <h2>Experience &amp; Education</h2>
+          <div class="resume-cols">
+            <div>
+              <div class="resume-item">
+                <h3>Full-Stack Developer Intern</h3>
+                <p>HomoDeus LLP<br />6 July 2026 – 17 August 2026</p>
+              </div>
+            </div>
+            <div>
+              <div class="resume-item">
+                <h3>BS Software Engineering</h3>
+                <p>
+                  The University of Faisalabad, 2023 – 2027<br />7th semester,
+                  in progress
+                </p>
+              </div>
+              <div class="resume-item">
+                <h3>FSc Pre-Engineering</h3>
+                <p>Cadet College Khushab, Soon Sakesar Valley</p>
+              </div>
+              <div class="resume-item">
+                <h3>Matriculation</h3>
+                <p>Govt High School, Faisalabad</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Latest news: AthleteIQ project (in development) ===== -->
+      <section id="blog">
+        <div class="wrap">
+          <h2>Latest News</h2>
+          <article class="news-card wide">
+            <small>In development · University team project</small>
+            <h3>AthleteIQ: AI-assisted training for handball athletes</h3>
+            <p>
+              Handball coaching in many Asian countries still depends on manual,
+              coach-only feedback, so athletes can carry a technique flaw for
+              years. AthleteIQ analyses an uploaded movement video, detects
+              full-body pose, measures joint-angle deviations against a
+              reference range and gives a movement-correctness score.
+            </p>
+            <ul>
+              <li>
+                Pose analysis with MediaPipe and a handball-specific scoring
+                rule set.
+              </li>
+              <li>
+                AI-generated coaching and diet plans, a signed PDF report and a
+                voice assistant in Urdu and English.
+              </li>
+              <li>
+                Separate roles for athletes, coaches and admins, with consent
+                that athletes can give and withdraw per coach.
+              </li>
+              <li>
+                Core scoring keeps working even when external AI services are
+                down.
+              </li>
+              <li>
+                Version 1 goal: score a 60-second video within 120 seconds.
+              </li>
+            </ul>
+            <div class="tags">
+              <span>React</span><span>FastAPI</span><span>PostgreSQL</span
+              ><span>MediaPipe</span><span>ClamAV</span><span>Nginx</span>
+            </div>
+          </article>
+          <div class="view-more">
+            <a class="btn" href="https://github.com/primeumer" rel="noopener"
+              >More on GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Contact details and message form ===== -->
+      <section id="contact" class="alt">
+        <div class="wrap">
+          <h2>Get in touch</h2>
+          <div class="contact-cards">
+            <div>
+              <h3>Address</h3>
+              <p style="margin: 0; color: var(--muted)">
+                Faisalabad, Punjab, Pakistan
+              </p>
+            </div>
+            <div>
+              <h3>Email</h3>
+              <a href="mailto:umer.alwl989@gmail.com">umer.alwl989@gmail.com</a>
+            </div>
+            <div>
+              <h3>Telephone</h3>
+              <a href="tel:+923020654730">0302-0654730</a>
+            </div>
+          </div>
+          <div class="message-box">
+            <h3>Send Me A Message</h3>
+            <div class="form-row">
+              <input
+                class="form-field"
+                id="contact-name"
+                placeholder="Your name"
+                aria-label="Your name"
+              /><input
+                class="form-field"
+                id="contact-email"
+                placeholder="Your email"
+                aria-label="Your email"
+              />
+            </div>
+            <input
+              class="form-field"
+              id="contact-subject"
+              placeholder="Subject"
+              aria-label="Subject"
+            />
+            <textarea
+              class="form-field"
+              id="contact-message"
+              placeholder="Your message"
+              aria-label="Your message"
+            ></textarea>
+            <button class="btn" id="send-btn" type="button">
+              Send Message
+            </button>
+          </div>
+          <ul class="social">
+            <li>
+              <a
+                href="https://github.com/primeumer"
+                rel="noopener"
+                aria-label="GitHub"
+                >Git</a
+              >
+            </li>
+            <li>
+              <a href="mailto:umer.alwl989@gmail.com" aria-label="Email">@</a>
+            </li>
+            <li><a href="tel:+923020654730" aria-label="Phone">Tel</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="wrap">
+        Copyright © 2026 Muhammad Umer Asif, All Rights Reserved.
+      </div>
+    </footer>
+
+    <!-- ===== JavaScript (particles, typing effect, filter, skill bars, contact form) ===== -->
+    <script src="script.js"></script>
+  </body>
+</html>
